@@ -1,39 +1,39 @@
 # ShopVerse - Profesyonel E-Ticaret Projesi
 
-TechStore, .NET 9 kullanılarak geliştirilmiş, gerçek hayat senaryolarını simüle eden, Çok Katmanlı (N-Layer) mimariye sahip kapsamlı bir E-Ticaret projesidir.
+Shopverse, .NET 9 kullanÄ±larak geliÅŸtirilmiÅŸ, gerÃ§ek hayat senaryolarÄ±nÄ± simÃ¼le eden, Ã‡ok KatmanlÄ± (N-Layer) mimariye sahip kapsamlÄ± bir E-Ticaret projesidir.
 
-Bu proje; Clean Code prensipleri, SOLID standartları ve modern yazılım geliştirme pratiklerine uygun olarak, ölçeklenebilir ve kurumsal bir mimariyle tasarlanmıştır.
+Bu proje; Clean Code prensipleri, SOLID standartlarÄ± ve modern yazÄ±lÄ±m geliÅŸtirme pratiklerine uygun olarak, Ã¶lÃ§eklenebilir ve kurumsal bir mimariyle tasarlanmÄ±ÅŸtÄ±r.
 
-## Mimari Yapı
+## Mimari YapÄ±
 
-Proje, sorumlulukların ayrılması (Separation of Concerns), sürdürülebilirlik ve test edilebilirlik için **N-Layer Architecture (Çok Katmanlı Mimari)** yapısında kurgulanmıştır:
+Proje, sorumluluklarÄ±n ayrÄ±lmasÄ± (Separation of Concerns), sÃ¼rdÃ¼rÃ¼lebilirlik ve test edilebilirlik iÃ§in **N-Layer Architecture (Ã‡ok KatmanlÄ± Mimari)** yapÄ±sÄ±nda kurgulanmÄ±ÅŸtÄ±r:
 
-* **ShopVerse.Entities:** Veritabanı tabloları, varlıklar (Entities) ve temel modeller.
-* **ShopVerse.DataAccess:** Veritabanı bağlamı (EF Core Context), migration işlemleri ve Generic Repository deseninin uygulandığı katman.
-* **ShopVerse.Business:** İş kuralları, validasyonlar (FluentValidation) ve veri transfer objeleri (DTO).
-* **ShopVerse.WebUI:** Müşteriler ve yönetim paneli için geliştirilen ASP.NET Core MVC arayüzü.
-* **ShopVerse.WebAPI:** Dış servisler ve farklı platformlar için veri sağlayan RESTful API katmanı.
+* **ShopVerse.Entities:** VeritabanÄ± tablolarÄ±, varlÄ±klar (Entities) ve temel modeller.
+* **ShopVerse.DataAccess:** VeritabanÄ± baÄŸlamÄ± (EF Core Context), migration iÅŸlemleri ve Generic Repository deseninin uygulandÄ±ÄŸÄ± katman.
+* **ShopVerse.Business:** Ä°ÅŸ kurallarÄ±, validasyonlar (FluentValidation) ve veri transfer objeleri (DTO).
+* **ShopVerse.WebUI:** MÃ¼ÅŸteriler ve yÃ¶netim paneli iÃ§in geliÅŸtirilen ASP.NET Core MVC arayÃ¼zÃ¼.
+* **ShopVerse.WebAPI:** DÄ±ÅŸ servisler ve farklÄ± platformlar iÃ§in veri saÄŸlayan RESTful API katmanÄ±.
 
-## Teknolojiler ve Araçlar
+## Teknolojiler ve AraÃ§lar
 
 * **Framework:** .NET 9.0
-* **Veritabanı:** MS SQL Server
-* **ORM:** Entity Framework Core (Code First Yaklaşımı)
-* **Kimlik Doğrulama:** ASP.NET Core Identity
-* **Doğrulama:** FluentValidation
+* **VeritabanÄ±:** MS SQL Server
+* **ORM:** Entity Framework Core (Code First YaklaÅŸÄ±mÄ±)
+* **Kimlik DoÄŸrulama:** ASP.NET Core Identity
+* **DoÄŸrulama:** FluentValidation
 * **Frontend:** ASP.NET Core MVC, Bootstrap 5, HTML5/CSS3
 * **Versiyon Kontrol:** Git
 
-## Temel Özellikler
+## Temel Ã–zellikler
 
-* **Gelişmiş Kategori Yönetimi:** İç içe sınırsız alt kategori yapısı (Örn: Elektronik -> Bilgisayar -> Dizüstü -> Gaming).
-* **Generic Repository Pattern:** Merkezi ve tekrar kullanılabilir veri erişim katmanı.
-* **Yönetim Paneli (Admin Dashboard):** Ürün, kategori, sipariş ve kullanıcı yönetimi için tam kontrol.
-* **Sepet ve Sipariş Süreci:** Oturum bazlı sepet yönetimi ve sipariş aşamaları.
-* **Ödeme Simülasyonu:** SOLID prensiplerine uygun, geliştirilebilir sahte banka servisi entegrasyonu.
-* **Web API Entegrasyonu:** Verilere dışarıdan erişim sağlayan API uç noktaları.
+* **GeliÅŸmiÅŸ Kategori YÃ¶netimi:** Ä°Ã§ iÃ§e sÄ±nÄ±rsÄ±z alt kategori yapÄ±sÄ± (Ã–rn: Elektronik -> Bilgisayar -> DizÃ¼stÃ¼ -> Gaming).
+* **Generic Repository Pattern:** Merkezi ve tekrar kullanÄ±labilir veri eriÅŸim katmanÄ±.
+* **YÃ¶netim Paneli (Admin Dashboard):** ÃœrÃ¼n, kategori, sipariÅŸ ve kullanÄ±cÄ± yÃ¶netimi iÃ§in tam kontrol.
+* **Sepet ve SipariÅŸ SÃ¼reci:** Oturum bazlÄ± sepet yÃ¶netimi ve sipariÅŸ aÅŸamalarÄ±.
+* **Ã–deme SimÃ¼lasyonu:** SOLID prensiplerine uygun, geliÅŸtirilebilir sahte banka servisi entegrasyonu.
+* **Web API Entegrasyonu:** Verilere dÄ±ÅŸarÄ±dan eriÅŸim saÄŸlayan API uÃ§ noktalarÄ±.
 
-## Proje Klasör Yapısı
+## Proje KlasÃ¶r YapÄ±sÄ±
 
 * ShopVerse.Business
 * ShopVerse.DataAccess
@@ -41,8 +41,8 @@ Proje, sorumlulukların ayrılması (Separation of Concerns), sürdürülebilirlik ve 
 * ShopVerse.WebAPI
 * ShopVerse.WebUI
 
-##  Lisans ve Telif Hakkı
+##  Lisans ve Telif HakkÄ±
 
-**© 2025 [Eyüp Mutlu Erol] - Tüm Hakları Saklıdır.**
+**Â© 2025 [EyÃ¼p Mutlu Erol] - TÃ¼m HaklarÄ± SaklÄ±dÄ±r.**
 
-Bu proje, sertifikasyon ve eğitim süreci kapsamında şahsi olarak geliştirilmiştir. Projenin kaynak kodlarının, tasarımının veya içeriğinin sahibinin yazılı izni olmaksızın kopyalanması, çoğaltılması veya ticari amaçla kullanılması yasaktır.
+Bu proje, sertifikasyon ve eÄŸitim sÃ¼reci kapsamÄ±nda ÅŸahsi olarak geliÅŸtirilmiÅŸtir. Projenin kaynak kodlarÄ±nÄ±n, tasarÄ±mÄ±nÄ±n veya iÃ§eriÄŸinin sahibinin yazÄ±lÄ± izni olmaksÄ±zÄ±n kopyalanmasÄ±, Ã§oÄŸaltÄ±lmasÄ± veya ticari amaÃ§la kullanÄ±lmasÄ± yasaktÄ±r.
